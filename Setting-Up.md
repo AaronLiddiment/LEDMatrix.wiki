@@ -11,7 +11,7 @@ Personally I use defines to make this clearer in the code, such as:-
 `#define MATRIX_TYPE    HORIZONTAL_ZIGZAG_MATRIX`  
 `cLEDMatrix<MATRIX_WIDTH, MATRIX_HEIGHT, MATRIX_TYPE> leds;`  
 
-You can get the memory address and size of the led array for the > addLeds call as follows:-
+You can get the memory address and size of the led array for the "addLeds" call as follows:-
 
 `FastLED.addLeds<CHIPSET, LED_PIN, COLOR_ORDER>(leds[0], leds.Size());`  
 
