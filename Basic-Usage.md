@@ -2,18 +2,17 @@
 
 In order to use the class you must have the following header files included in your program:-
 
-`#include <FastLED.h>`
-***
-`#include <LEDMatrix.h>`
+`    #include <LEDMatrix.h>`
+`    #include <FastLED.h>`
 
 You must declare an instance of the cLEDMatrix class as this is used to modify the
 LED data according to the matrix dimensions and layout. Personally I use defines to
 make this clearer in the code, such as:-
 
-`	#define MATRIX_WIDTH   68`
-	`#define MATRIX_HEIGHT  7`
-	`#define MATRIX_TYPE    HORIZONTAL_ZIGZAG_MATRIX`
-	`cLEDMatrix<MATRIX_WIDTH, MATRIX_HEIGHT, MATRIX_TYPE> leds;`
+`    #define MATRIX_WIDTH   68`
+    `#define MATRIX_HEIGHT  7`
+    `#define MATRIX_TYPE    HORIZONTAL_ZIGZAG_MATRIX`
+    `cLEDMatrix<MATRIX_WIDTH, MATRIX_HEIGHT, MATRIX_TYPE> leds;`
 
 There are four matrix types which are delcared at the top of the LEDMatrix header file.
 HORIZONTAL_MATRIX, VERTICAL_MATRIX, HORIZONTAL_ZIGZAG_MATRIX and VERTICAL_ZIGZAG_MATRIX.
