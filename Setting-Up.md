@@ -15,8 +15,7 @@ You can get the memory address and size of the led array for the "addLeds" call 
 
 `FastLED.addLeds<CHIPSET, LED_PIN, COLOR_ORDER>(leds[0], leds.Size());`  
 
-There are four matrix types defined at the top of the LEDMatrix header file "HORIZONTAL_MATRIX,`VERTICAL_MATRIX`,`HORIZONTAL_ZIGZAG_MATRIX`,`VERTICAL_ZIGZAG_MATRIX`".  
-The type refers to led wiring order and direction. It is also possible to reverse the X and/or Y axis by using a negative (-) sign before the width/height values:-
+There are four matrix types defined at the top of the LEDMatrix header file. The type refers to led wiring order and direction. It is also possible to reverse the X and/or Y axis by using a negative (-) sign before the width/height values:-
 
 `cLEDMatrix<MATRIX_WIDTH, -MATRIX_HEIGHT, MATRIX_TYPE> leds;`  
 
