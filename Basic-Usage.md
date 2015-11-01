@@ -2,7 +2,8 @@
 
 In order to use the class you must have the following header files included in your program:-
 
-`#include <FastLED.h>`\n
+`#include <FastLED.h>`
+***
 `#include <LEDMatrix.h>`
 
 You must declare an instance of the cLEDMatrix class as this is used to modify the
