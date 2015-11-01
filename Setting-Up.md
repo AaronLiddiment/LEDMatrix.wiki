@@ -15,7 +15,7 @@ You can get the memory address and size of the led array for the `addLeds` call 
 
 `FastLED.addLeds<CHIPSET, LED_PIN, COLOR_ORDER>(leds[0], leds.Size());`  
 
-There are four matrix types (`HORIZONTAL_MATRIX`,`VERTICAL_MATRIX`,`HORIZONTAL_ZIGZAG_MATRIX`,`VERTICAL_ZIGZAG_MATRIX`) which are defined at the top of the LEDMatrix header file.  
+There are four matrix types defined at the top of the LEDMatrix header file (`HORIZONTAL_MATRIX`,`VERTICAL_MATRIX`,`HORIZONTAL_ZIGZAG_MATRIX`,`VERTICAL_ZIGZAG_MATRIX`)  
 If your wired origin is not in the corner that you would like as (0, 0) you can make the appropriate dimension negative to reverse that axis.
 
 
