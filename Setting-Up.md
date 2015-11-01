@@ -19,5 +19,5 @@ There are four matrix types defined at the top of the LEDMatrix header file. The
 
 `cLEDMatrix<MATRIX_WIDTH, -MATRIX_HEIGHT, MATRIX_TYPE> leds;`  
 
-In the above example this would move the Y0 to the opposite end, so would be used where the first led is at the top but you still want Y0 to be at the bottom.
+In the above example this would move the Y origin to the opposite end, so would be used where the first led is at the top but you still want Y origin to be at the bottom.
 
