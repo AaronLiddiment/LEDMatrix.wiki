@@ -1,6 +1,6 @@
 ## Welcome to the LEDMatrix wiki!
 
-###Overview
+### Overview
 
 This class aims to make using an X/Y/Z matrix of LED's in FastLED much simpler by allowing you to use X/Y to access it.  
 The CRGB led array for FastLED is allocated within the class.  
